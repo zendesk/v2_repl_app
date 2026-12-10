@@ -48,5 +48,9 @@
   },
   "resolutions": {
     "loader-utils": ">=1.4.1"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.0",
+    "terser": "5.51.3"
   }
 }
